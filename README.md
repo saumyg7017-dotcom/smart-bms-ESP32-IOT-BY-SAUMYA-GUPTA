@@ -1,5 +1,4 @@
 # Smart BMS — ESP32 & IoT
-ElevanceSkills Internship | July 2026
 
 ## Tasks Completed
 - Task 1: Battery Intelligence Engine
