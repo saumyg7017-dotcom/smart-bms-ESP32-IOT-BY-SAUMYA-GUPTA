@@ -15,7 +15,7 @@
 
 #define BLYNK_TEMPLATE_ID "TMPL3Gpng4IGh"
 #define BLYNK_TEMPLATE_NAME "Smart BMS"
-#define BLYNK_AUTH_TOKEN    
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 #define BLYNK_PRINT Serial
 
 #include <WiFi.h>
